@@ -8,5 +8,5 @@ BCA student at Rajagiri College of Social Sciences, interested in full-stack web
 Python, React, Node.js, Express, MongoDB, TensorFlow
 
 ## Connect
-- LinkedIn: https://www.linkedin.com/in/joyal-raju-/
+- LinkedIn: https://www.linkedin.com/in/joyal-raju-n/
 - Email: joyalraju402@gmail.com
