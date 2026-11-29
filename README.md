@@ -5,7 +5,7 @@ BCA student at Rajagiri College of Social Sciences, interested in full-stack web
 [TrainNow repository](https://github.com/joyalraju22/TrainNow-LIve-Tracking-System)
 
 ## Tech I work with
-Python, React, Node.js, Express, MongoDB, TensorFlow
+Python, React, Node.js, Express, MongoDB, TensorFlow, YOLO
 
 ## Connect
 - LinkedIn: https://www.linkedin.com/in/joyal-raju-n/
